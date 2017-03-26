@@ -1,6 +1,6 @@
 The more "static" part of gameplay, containers for cards.
 
-Rather than using a template type system (like [[Cards]]), the "table"/layout is provided as a single HTML+CSS definition, with the areas identified via an attribute (`data-card-area-name` or similar).
+Rather than using a template type system (like [[Cards|Card]]), the "table"/layout is provided as a single HTML+CSS definition, with the areas identified via an attribute (`data-card-area-name` or similar).
 
 The areas should be block elements, which the framework will fill with cards. Behaviour of the framework when doing this filling is defined by configuration.
 
