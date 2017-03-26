@@ -1,0 +1,2 @@
+Implementer provides HTML+CSS/Vue template for layout and JSON data to populate.
+Mandatory outer div with no classes/attributes/etc? Wrap provided HTML in this div? (framework will attach ID and possibly JSON data to this div).
