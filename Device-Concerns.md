@@ -1,6 +1,6 @@
 ## Mobile-First Design and Implementation
 
-The engine will be designed using the **'mobile-first'** paradigm. Although most of the design/layout for a specific game is in the hands of the implementer, the engine will still assume that the implementer is using a mobile-first approach in order facilitate such an implementer where possible. This is based on the assumption that it is easier for a desktop-first implementer to use a mobile-first framework than the converse.
+The engine will be designed using the **'mobile-first'** paradigm. Although most of the design/layout for a specific game is in the hands of the implementer, the engine will still assume that the implementer is using a mobile-first approach. This is because it is assumed that a mobile-first implementation will require more support than a desktop-first implementation (i.e. a desktop-first approach is unlikely to be hindered by a mobile-first engine).
 
 The aim is to provide a responsive style of implementation; however, instead of detecting a user's screen size initially, instead the user will be directed to choose a screen type upon entering a game: mobile, tablet, or desktop. This is intended to give users a choice of screen types regardless of which device they are actually using to play the game. After the user has chosen a screen type, this choice will be used to influence the game layout and UI in a traditionally responsive manner.
 
