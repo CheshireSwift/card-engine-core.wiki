@@ -1,2 +1,6 @@
-[[Card]]
-[[Areas]]
+* [[Card]]
+* [[Area]]
+
+---------------------
+
+* [[Device Concerns]]
